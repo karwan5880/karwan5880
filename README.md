@@ -13,7 +13,7 @@ I'm pursuing a PhD at **Universiti Tunku Abdul Rahman (UTAR)** in Kampar, workin
 ### Currently working on
 
 - **Robotics & embodied AI** — control, perception, and live software integration on humanoid hardware
-- **Systems & software integration** — C++ and Python tooling and developer workflows
+- **Systems & software integration** — C/C++ and Python robot software, speech-to-speech voice loops, and the web apps around them (iPad tutor and parent apps)
 - **Personal web projects** — Next.js + Cloudflare Workers apps and [leongkarwan.com](https://leongkarwan.com)
 
 ### Selected work
