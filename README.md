@@ -8,7 +8,7 @@
 
 <br />
 
-I'm pursuing a PhD at **Universiti Tunku Abdul Rahman (UTAR)** in Kampar, working on robotics, AI, and software integration. On weekends, I build small tools and stream on YouTube.
+I'm pursuing a PhD at **Universiti Tunku Abdul Rahman (UTAR)** in Kampar, working on robotics, AI, and software integration. On weekends, I build small tools.
 
 ### Currently working on
 
