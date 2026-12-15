@@ -33,7 +33,7 @@ I'm pursuing a PhD at **Universiti Tunku Abdul Rahman (UTAR)** in Kampar, curren
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
-  <img alt="3D contribution graph" src="./profile-3d-contrib/profile-gitblue.svg" width="100%" />
+  <img alt="3D contribution graph" src="./profile-3d-contrib/profile-green-animate.svg" width="100%" />
 </picture>
 
 <picture>
