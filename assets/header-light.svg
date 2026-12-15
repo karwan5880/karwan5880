@@ -1,23 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="210" viewBox="0 0 860 210" role="img" aria-label="Leong Kar Wan — PhD Student in Robotics, AI &amp; Software Integration at UTAR">
   <title>Leong Kar Wan — Robotics, AI &amp; Software Integration</title>
+<style>
+@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes pulse{0%,100%{opacity:1;r:3.5px}50%{opacity:.35;r:5px}}
+@keyframes sweep{from{transform:translateX(-200px)}to{transform:translateX(1060px)}}
+.a{opacity:0;animation:up .8s ease-out forwards}
+.d1{animation-delay:.1s}.d2{animation-delay:.35s}.d3{animation-delay:.6s}.d4{animation-delay:.85s}
+.bar{transform-origin:48px 164px;transform:scaleX(0);animation:grow 1.2s .5s cubic-bezier(.2,.8,.2,1) forwards}
+.dot{animation:pulse 2.4s ease-in-out infinite}
+.sw{animation:sweep 7s 1.5s linear infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;transform:none!important}}
+</style>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#3d7480" stop-opacity="0"/><stop offset=".5" stop-color="#3d7480" stop-opacity=".12"/><stop offset="1" stop-color="#3d7480" stop-opacity="0"/></linearGradient><clipPath id="c"><rect width="860" height="210" rx="6"/></clipPath></defs>
   <rect width="860" height="210" rx="6" fill="#edf2f3" />
   <rect x="0.5" y="0.5" width="859" height="209" rx="5.5" fill="none" stroke="#c8d4d7" stroke-width="1" />
+  <g clip-path="url(#c)"><rect class="sw" x="0" y="0" width="200" height="210" fill="url(#g)"/></g>
 
   <!-- Subtle architectural grid lines -->
   <line x1="48" y1="54" x2="812" y2="54" stroke="#c8d4d7" stroke-width="1" />
   <line x1="48" y1="164" x2="812" y2="164" stroke="#c8d4d7" stroke-width="1" />
-  <line x1="48" y1="164" x2="176" y2="164" stroke="#3f6b78" stroke-width="2" />
+  <line class="bar" x1="48" y1="164" x2="176" y2="164" stroke="#3f6b78" stroke-width="2" />
 
   <!-- Top metadata bar -->
-  <circle cx="53" cy="33" r="3.5" fill="#9b5f49" />
-  <text x="66" y="37" fill="#5f7076" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" letter-spacing="1.4">UTAR · KAMPAR, MALAYSIA</text>
-  <text x="812" y="37" text-anchor="end" fill="#3f6b78" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" letter-spacing="1.2">LEONGKARWAN.COM</text>
+  <circle class="dot" cx="53" cy="33" r="3.5" fill="#9b5f49" />
+  <text class="a d1" x="66" y="37" fill="#5f7076" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" letter-spacing="1.4">UTAR · KAMPAR, MALAYSIA</text>
+  <text class="a d1" x="812" y="37" text-anchor="end" fill="#3f6b78" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" letter-spacing="1.2">LEONGKARWAN.COM</text>
 
   <!-- Name + subtitle -->
-  <text x="48" y="109" fill="#17242b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="600" letter-spacing="-1.4">Leong Kar Wan<tspan fill="#9b5f49">.</tspan></text>
-  <text x="48" y="140" fill="#4f6067" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">PhD student working on robotics, AI, and software integration.</text>
+  <text class="a d2" x="48" y="109" fill="#17242b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="600" letter-spacing="-1.4">Leong Kar Wan<tspan fill="#9b5f49">.</tspan></text>
+  <text class="a d3" x="48" y="140" fill="#4f6067" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">PhD student researching Human-Robot Interaction (HRI) on humanoid robots.</text>
 
   <!-- Footer disciplines -->
-  <text x="48" y="188" fill="#5f7076" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="1.1">ROBOTICS  ·  AI  ·  C/C++  ·  PYTHON</text>
-  <text x="812" y="188" text-anchor="end" fill="#91a6ac" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="1.1">M.ENG.SC · B.CS (HONS)</text>
+  <text class="a d4" x="48" y="188" fill="#5f7076" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="1.1">ROBOTICS  ·  AI  ·  C/C++  ·  PYTHON</text>
+  <text class="a d4" x="812" y="188" text-anchor="end" fill="#91a6ac" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="1.1">M.ENG.SC · B.CS (HONS)</text>
 </svg>

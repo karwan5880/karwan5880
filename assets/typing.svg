@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="50" viewBox="0 0 860 50" role="img" aria-label="Human-Robot Interaction (HRI) framework · Humanoid robot tutors for children · Speech-to-speech voice loops · C/C++ · Python robot software"><style>@keyframes t{0%{clip-path:inset(0 100% 0 0);opacity:1}8.57%{clip-path:inset(0 0 0 0)}22.14%{clip-path:inset(0 0 0 0);opacity:1}25.00%,100%{opacity:0;clip-path:inset(0 0 0 0)}}
+@keyframes b{50%{opacity:0}}
+text{font:500 22px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;fill:#3d7480;opacity:0;animation:t 14.0s steps(40,end) infinite}
+@media (prefers-color-scheme:dark){text{fill:#9bc1ca}}
+.c{fill:#e1a184;animation:b 1s step-end infinite;opacity:1}
+@media (prefers-reduced-motion:reduce){text{animation:none;opacity:0}#t0{opacity:1;clip-path:none}}</style><text id="t0" x="430" y="34" text-anchor="middle" style="animation-delay:0.0s">Human-Robot Interaction (HRI) framework</text><text id="t1" x="430" y="34" text-anchor="middle" style="animation-delay:3.5s">Humanoid robot tutors for children</text><text id="t2" x="430" y="34" text-anchor="middle" style="animation-delay:7.0s">Speech-to-speech voice loops</text><text id="t3" x="430" y="34" text-anchor="middle" style="animation-delay:10.5s">C/C++ · Python robot software</text></svg>
