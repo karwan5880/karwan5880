@@ -27,9 +27,24 @@ I'm pursuing a PhD at **Universiti Tunku Abdul Rahman (UTAR)** in Kampar, curren
 
 ### Core stack
 
-`C/C++` · `Python` · `TypeScript` · `React` · `Next.js` · `Cloudflare Workers` · `PyTorch` · `Linux` · `Docker`
+<p>
+  <img src="https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C/C++" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare Workers" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+</p>
 
 ### Contributions
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=karwan5880&show_icons=true&hide=issues,contribs&bg_color=152127&title_color=9bc1ca&text_color=c1ced0&icon_color=e1a184&hide_border=true&border_radius=6" alt="GitHub stats" />
+  <img height="165" src="https://streak-stats.demolab.com?user=karwan5880&background=152127&ring=9bc1ca&fire=e1a184&currStreakNum=eef3f2&sideNums=eef3f2&currStreakLabel=9bc1ca&sideLabels=9fb0b5&dates=60757c&stroke=33464d&hide_border=true&border_radius=6" alt="GitHub streak" />
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
